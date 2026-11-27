@@ -1,0 +1,512 @@
+﻿[
+  {
+    "id": "frieren",
+    "title": "Sousou no Frieren",
+    "japaneseTitle": "葬送のフリーレン (Frieren: Más allá del final del viaje)",
+    "coverImage": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "Tras derrotar al Rey Demonio junto a su grupo de héroes en una travesía de una década, la elfa maga Frieren debe enfrentar el paso implacable del tiempo para quienes viven vidas efímeras. Años después de la muerte de Himmel, emprende un nuevo viaje hacia el norte para comprender los lazos y sentimientos que dejó atrás.",
+    "genres": ["Fantasía", "Aventura", "Drama", "Shonen"],
+    "studio": "Madhouse",
+    "year": 2023,
+    "season": "Otoño 2023",
+    "episodes": 28,
+    "status": "Finalizado",
+    "overallScore": 9.8,
+    "isFeatured": true,
+    "breakdown": {
+      "story": 9.9,
+      "storyComment": "Una magistral lección de narrativa melancólica y ritmo pausado pero jamás aburrido. Trata la memoria, el duelo y el legado con una madurez inusitada.",
+      "animation": 9.8,
+      "animationComment": "Madhouse en su máximo esplendor: desde la hierba meciéndose con el viento hasta combates mágicos que desafían la gravedad con coreografía y sakuga descomunales.",
+      "characters": 9.7,
+      "charactersComment": "Frieren, Fern y Stark forman una dinámica conmovedora. Cada secundario posee motivaciones tangibles y profundas.",
+      "soundtrack": 9.9,
+      "soundtrackComment": "Evan Call compone una partitura sinfónica medieval deslumbrante que eleva cada plano emocional al olimpo sonoro."
+    },
+    "pros": [
+      "Tratamiento filosófico y maduro del tiempo y la finitud humana",
+      "Combates con dirección impecable (especialmente el arco del examen de magos)",
+      "Banda sonora celestial de Evan Call",
+      "Química entrañable y natural entre el elenco principal"
+    ],
+    "cons": [
+      "Su ritmo contemplativo inicial puede requerir paciencia para quienes busquen acción constante"
+    ],
+    "verdict": "Una obra maestra indiscutible de la animación japonesa contemporánea. Logra trascender las convenciones del género fantástico para entregar una experiencia reflexiva, visualmente deslumbrante y profundamente humana.",
+    "fullReview": "Sousou no Frieren no comienza con el inicio de una leyenda, sino con su desenlace. Esa premisa invierte el tropo tradicional del viaje del héroe y nos sitúa en la perspectiva de un ser cuasi inmortal que recién comprende el valor de los instantes compartidos cuando estos ya pertenecen al pasado.\n\nLa dirección de Keiichirou Saitou sabe cuándo dejar respirar a los personajes y cuándo desatar tormentas mágicas de una fluidez insuperable. No hay diálogo innecesario; las miradas, los silencios y los detalles del entorno comunican tanto como las palabras.\n\nEs un anime que cura el alma al mismo tiempo que deleita a los entusiastas de la animación con batallas que rivalizan con lo mejor de la industria.",
+    "spoilerSection": "El clímax del examen de magos de primera clase contra el clon de Frieren exhibe una sincronización mágica y de audio sin parangón en años recientes. Asimismo, los flashbacks constantes a Himmel revelan la sutil pero inmensa huella que el héroe dejó en cada decisión que Frieren toma en el presente.",
+    "communityReviews": [
+      {
+        "id": "cr-1",
+        "author": "Kenshiro99",
+        "rating": 10,
+        "date": "2024-04-10",
+        "title": "La mejor serie de la década",
+        "content": "Hacía años que una serie no me conmovía tanto. El episodio de Fern y Stark bailando en el banquete es puro cine de animación.",
+        "likes": 142,
+        "hasSpoiler": false
+      },
+      {
+        "id": "cr-2",
+        "author": "SakugaFan",
+        "rating": 9.5,
+        "date": "2024-03-25",
+        "title": "El examen de magos elevó todo a otro nivel",
+        "content": "Pensé que sería solo una serie tranquila y reflexiva, pero cuando llegaron las peleas mágicas Madhouse demostró de lo que es capaz.",
+        "likes": 89,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "shingeki-no-kyojin",
+    "title": "Shingeki no Kyojin",
+    "japaneseTitle": "進撃の巨人 (Attack on Titan)",
+    "coverImage": "https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "La humanidad vive confinada tras tres gigantescos muros para protegerse de los titanes devoradores. Tras la caída del Muro María, Eren Jaeger se alista en la Legión de Reconocimiento para erradicar a los titanes, sin sospechar la conspiración geopolítica que envuelve al mundo entero.",
+    "genres": ["Acción", "Misterio", "Drama", "Shonen"],
+    "studio": "Wit Studio / MAPPA",
+    "year": 2013,
+    "season": "2013 - 2023",
+    "episodes": 89,
+    "status": "Finalizado",
+    "overallScore": 9.6,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 9.8,
+      "storyComment": "Uno de los guiones más apasionantes y repletos de giros calculados de la historia del medio.",
+      "animation": 9.5,
+      "animationComment": "Las secuencias tridimensionales de Wit Studio y la atmósfera bélica descarnada de MAPPA son icónicas.",
+      "characters": 9.4,
+      "charactersComment": "Evolución psicológica perturbadora y matizada de Eren, Armin, Reiner y Levi.",
+      "soundtrack": 10.0,
+      "soundtrackComment": "Hiroyuki Sawano y Kohta Yamamoto crearon la banda sonora más épica de la última década."
+    },
+    "pros": [
+      "Giros argumentales históricos que redefinen la historia completa",
+      "Banda sonora incombustible",
+      "Personajes complejos en dilemas morales sin respuestas fáciles",
+      "Tensión incesante"
+    ],
+    "cons": [
+      "Final divisivo y fragmentación en múltiples temporadas finales"
+    ],
+    "verdict": "Un hito cultural global y una tragedia bélica de enorme calado filosófico sobre la libertad y el odio cíclico.",
+    "fullReview": "Attack on Titan trasciende las etiquetas del shonen convencional. Lo que comenzó como un thriller de supervivencia contra gigantes caníbales mutó en una severa disección del nacionalismo, la segregación, el trauma generacional y las consecuencias devastadoras del extremismo.",
+    "spoilerSection": "La activación del Retumbar y el descenso de Eren a la condición de antagonista global ofrecen uno de los contrastes éticos más fascinantes del anime.",
+    "communityReviews": [
+      {
+        "id": "cr-aot-1",
+        "author": "ErwinSalute",
+        "rating": 10,
+        "date": "2023-11-20",
+        "title": "SHINZOU WO SASAGEYO!",
+        "content": "La temporada 3 parte 2 es el pico más alto de emoción que he sentido viendo animación japonesa.",
+        "likes": 230,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "cyberpunk-edgerunners",
+    "title": "Cyberpunk: Edgerunners",
+    "japaneseTitle": "サイバーパンク エッジランナーズ",
+    "coverImage": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "En una Night City hipertecnológica e implacable, David Martínez pierde a su madre en la violencia urbana y decide sobrevivir implantándose equipo militar clandestino y convirtiéndose en mercenario junto a la netrunner Lucy.",
+    "genres": ["Acción", "Ciencia Ficción", "Drama"],
+    "studio": "Trigger",
+    "year": 2022,
+    "season": "Otoño 2022",
+    "episodes": 10,
+    "status": "Finalizado",
+    "overallScore": 9.3,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 9.0,
+      "storyComment": "Directa, visceral y fiel a la desolación de la distopía corporativa de Mike Pondsmith.",
+      "animation": 9.8,
+      "animationComment": "Studio Trigger en estado de gracia con paletas neón chirriantes y dinamismo frenético.",
+      "characters": 9.2,
+      "charactersComment": "El romance entre David y Lucy sostiene con enorme calidez el desplome trágico hacia la ciberpsicosis.",
+      "soundtrack": 9.6,
+      "soundtrackComment": "Música electrónica electrizante y el icónico tema I Really Want to Stay at Your House."
+    },
+    "pros": [
+      "Estilo visual único de Hiroyuki Imaishi",
+      "Duración compacta de 10 episodios perfecta sin relleno",
+      "Química arrolladora entre David y Lucy",
+      "Impacto emocional demoledor"
+    ],
+    "cons": [
+      "El tramo medio avanza a velocidad vertiginosa"
+    ],
+    "verdict": "Un chute de adrenalina y neón con una carga emocional devastadora. Trigger en su máxima expresión artística.",
+    "fullReview": "En Night City no existen leyendas vivas, solo tumbas con renombre. Edgerunners toma esa premisa y construye un relato conciso y arrollador sobre la ambición desmedida, el amor entre marginados y el costo demoledor de perder la humanidad.",
+    "spoilerSection": "La escena final de Lucy contemplando la superficie de la luna mientras recuerda a David es pura poesía melancólica.",
+    "communityReviews": [
+      {
+        "id": "cr-cb-1",
+        "author": "LucyInTheSky",
+        "rating": 10,
+        "date": "2022-10-15",
+        "title": "Imposible no llorar con el final",
+        "content": "La mezcla de violencia gráfica, diseño de arte futurista y romance trágico es insuperable.",
+        "likes": 305,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "jujutsu-kaisen",
+    "title": "Jujutsu Kaisen",
+    "japaneseTitle": "呪術廻戦",
+    "coverImage": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "Yuji Itadori ingiere un dedo maldito de Ryomen Sukuna, el temido Rey de las Maldiciones, para salvar a sus compañeros. Ahora hospeda a una entidad maligna mientras entrena en la escuela de hechicería de Tokio bajo la tutela de Satoru Gojo.",
+    "genres": ["Acción", "Sobrenatural", "Shonen"],
+    "studio": "MAPPA",
+    "year": 2020,
+    "season": "2020 - 2023",
+    "episodes": 47,
+    "status": "En Emisión",
+    "overallScore": 9.1,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 8.7,
+      "storyComment": "Sistema de magia riguroso y combates de estrategia mortal con un arco de Shibuya demoledor.",
+      "animation": 9.8,
+      "animationComment": "MAPPA convocó a los animadores webgen más talentosos del planeta para coreografiar batallas legendarias.",
+      "characters": 9.2,
+      "charactersComment": "Satoru Gojo, Sukuna, Nanami y Nobara poseen una presencia magnética y carisma desbordante.",
+      "soundtrack": 9.1,
+      "soundtrackComment": "Fusión vanguardista de rock, electrónica y rap con aperturas inolvidables como Kaikai Kitan y SPECIALZ."
+    },
+    "pros": [
+      "Sakuga y dinamismo de combate en la vanguardia del anime",
+      "Personajes carismáticos tanto en el bando heroico como antagónico",
+      "Cero complacencia con la seguridad del elenco",
+      "Ritmo electrizante"
+    ],
+    "cons": [
+      "Sistemas de técnicas malditas que a veces exigen explicaciones muy densas"
+    ],
+    "verdict": "El shonen de acción moderno en su punto de ebullición técnica y visual más impresionante.",
+    "fullReview": "Jujutsu Kaisen se deshace de sermones morales y va directo al pulso de la acción descarnada. El arco del Incidente de Shibuya es una montaña rusa de tensión y calamidad continua donde cada combate cuenta.",
+    "spoilerSection": "La masacre provocada por la Expansión de Dominio de Sukuna y la despedida de Nanami marcan la pérdida total de la inocencia de Itadori.",
+    "communityReviews": [
+      {
+        "id": "cr-jjk-1",
+        "author": "UnlimitedVoid",
+        "rating": 9.5,
+        "date": "2024-01-05",
+        "title": "Shibuya fue un descontrol total",
+        "content": "La pelea de Sukuna contra Mahoraga en el episodio 17 es de lo más descomunal jamás dibujado.",
+        "likes": 210,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "steins-gate",
+    "title": "Steins;Gate",
+    "japaneseTitle": "シュタインズ・ゲート",
+    "coverImage": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "En Akihabara, el excéntrico Rintaro Okabe inventa accidentalmente un dispositivo capaz de enviar correos electrónicos al pasado. Al alterar la línea del tiempo, desata una cadena de tragedias que lo obligará a luchar solo contra el destino para salvar a quienes ama.",
+    "genres": ["Ciencia Ficción", "Psicológico", "Misterio", "Drama"],
+    "studio": "White Fox",
+    "year": 2011,
+    "season": "Primavera 2011",
+    "episodes": 24,
+    "status": "Finalizado",
+    "overallScore": 9.7,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 10.0,
+      "storyComment": "Estructura de paradojas y líneas temporales perfecta; cada detalle del comienzo encaja con precisión suiza.",
+      "animation": 8.8,
+      "animationComment": "Dirección ambiental austera y colores desaturados que transmiten una claustrofobia psicológica palpable.",
+      "characters": 9.9,
+      "charactersComment": "Okabe y Kurisu Makise forman la mejor dupla intelectual y romántica de la ciencia ficción japonesa.",
+      "soundtrack": 9.4,
+      "soundtrackComment": "Melodías de piano conmovedoras y el legendario opening Hacking to the Gate."
+    },
+    "pros": [
+      "Coherencia temporal rigurosa y sin cabos sueltos",
+      "Tensión psicológica asfixiante a partir del punto de inflexión",
+      "Romance orgánico y conmovedor",
+      "Conclusión triunfal e inolvidable"
+    ],
+    "cons": [
+      "Arranque inicial pausado que desconcierta a espectadores impacientes"
+    ],
+    "verdict": "La cúspide de la ciencia ficción y el suspenso en el anime. Una historia redonda que deja huella imborrable.",
+    "fullReview": "Steins;Gate ejemplifica el valor de la anticipación narrativa. Una vez que el reloj de arena se rompe, la comedia ligera de científicos amateurs muta en un calvario psicológico donde cada salto en el tiempo cuesta un pedazo de cordura.",
+    "spoilerSection": "La paradoja final para engañar al mundo sin alterar el pasado en la línea de Steins Gate es pura genialidad de guion.",
+    "communityReviews": [
+      {
+        "id": "cr-sg-1",
+        "author": "ElPsyKongroo",
+        "rating": 10,
+        "date": "2023-09-12",
+        "title": "La verdadera línea del tiempo",
+        "content": "No juzgues la serie por sus primeros capítulos. El viaje de Okabe es una de las mayores joyas narrativas jamás escritas.",
+        "likes": 290,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "bocchi-the-rock",
+    "title": "Bocchi the Rock!",
+    "japaneseTitle": "ぼっち・ざ・ろっく！",
+    "coverImage": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "Hitori Gotoh es una chica introvertida con extrema timidez que practica la guitarra horas al día soñando con unirse a una banda. Cuando Nijika Ijichi la invita de emergencia a la Kessoku Band, Bocchi deberá superar sus ataques de pánico para actuar frente al público.",
+    "genres": ["Comedia", "Música", "Slice of Life"],
+    "studio": "CloverWorks",
+    "year": 2022,
+    "season": "Otoño 2022",
+    "episodes": 12,
+    "status": "Finalizado",
+    "overallScore": 9.2,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 8.9,
+      "storyComment": "Retrato tierno, hilarante y libre de cinismo de la ansiedad social moderna.",
+      "animation": 9.8,
+      "animationComment": "CloverWorks desplegó plastilina, 3D deliberadamente defectuoso y sakuga musical virtuoso.",
+      "characters": 9.4,
+      "charactersComment": "Bocchi es un espejo generacional y las cuatro integrantes de la banda desbordan simpatía.",
+      "soundtrack": 9.6,
+      "soundtrackComment": "Composiciones de J-Rock genuinas y con garra indie que escalaron a los primeros puestos de Japón."
+    },
+    "pros": [
+      "Inventiva cómica y visual fuera de serie",
+      "Banda sonora de rock auténtica y enérgica",
+      "Empatía genuina con la introversión sin ridiculizarla",
+      "Dirección dinámica en cada plano"
+    ],
+    "cons": [
+      "Solo 12 episodios que se pasan en un suspiro"
+    ],
+    "verdict": "Una de las comedias más originales, refrescantes y entrañables de los últimos años. Imposible no amarla.",
+    "fullReview": "Bocchi the Rock! transformó un concepto habitual en una fiesta visual de experimentación y risas. CloverWorks aborda la ansiedad con humor absurdo pero con un respeto absoluto por el amor a la música en vivo.",
+    "spoilerSection": "El solo improvisado con una botella de vidrio cuando a Bocchi se le rompe una cuerda es uno de los homenajes al rock más sublimes del anime.",
+    "communityReviews": [
+      {
+        "id": "cr-btr-1",
+        "author": "KessokuFan",
+        "rating": 10,
+        "date": "2023-03-01",
+        "title": "Todos somos Bocchi",
+        "content": "La creatividad con la que animan los delirios de ansiedad de Hitori es histórica. Las canciones van directo a tu playlist.",
+        "likes": 204,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "vinland-saga",
+    "title": "Vinland Saga",
+    "japaneseTitle": "ヴィンランド・サガ",
+    "coverImage": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "Criado entre saqueadores vikingos tras ver morir a su padre, el joven Thorfinn dedica su vida a la venganza. Años después, roto por el vacío de la violencia, emprende una dolorosa búsqueda de expiación hacia una tierra lejana sin guerras ni cadenas.",
+    "genres": ["Acción", "Drama", "Seinen"],
+    "studio": "Wit Studio / MAPPA",
+    "year": 2019,
+    "season": "2019 - 2023",
+    "episodes": 48,
+    "status": "Finalizado",
+    "overallScore": 9.5,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 9.8,
+      "storyComment": "Estudio monumental sobre la futilidad de la violencia, la servidumbre y el verdadero significado de la paz.",
+      "animation": 9.4,
+      "animationComment": "Combates sangrientos y crudos en la primera mitad, y belleza pastoral solemne en la segunda.",
+      "characters": 9.9,
+      "charactersComment": "Askeladd y Thorfinn poseen una de las dinámicas maestro-rival más complejas del género seinen.",
+      "soundtrack": 9.4,
+      "soundtrackComment": "Yutaka Yamada aporta una partitura orquestal nórdica llena de lamento y nobleza."
+    },
+    "pros": [
+      "Arco de redención de Thorfinn magistralmente ejecutado",
+      "Askeladd como personaje brillante e impredecible",
+      "Fidelidad y peso histórico",
+      "Mensaje ético poderoso: No tienes enemigos"
+    ],
+    "cons": [
+      "El drástico cambio hacia la introspección agrícola en la temporada 2 desafió a fans de la acción pura"
+    ],
+    "verdict": "Una cumbre madura del anime histórico y filosófico. Recuerda que la verdadera fuerza está en romper la rueda del odio.",
+    "fullReview": "Vinland Saga rechaza la exaltación del guerrero brutal. La serie nos muestra las consecuencias traumáticas de la espada y el precio sobrehumano de sembrar vida en una tierra devastada por el pillaje.",
+    "spoilerSection": "La escena en que Thorfinn resiste 100 golpes sin devolver uno solo para conseguir una audiencia de paz sintetiza el corazón de toda la saga.",
+    "communityReviews": [
+      {
+        "id": "cr-vs-1",
+        "author": "Thororson",
+        "rating": 10,
+        "date": "2023-08-11",
+        "title": "Verdadera madurez narrativa",
+        "content": "La temporada 2 es una obra de arte humanista. El desarrollo de Thorfinn cura el alma.",
+        "likes": 320,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "kimetsu-no-yaiba",
+    "title": "Kimetsu no Yaiba",
+    "japaneseTitle": "鬼滅の刃 (Demon Slayer)",
+    "coverImage": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "En la era Taisho, Tanjiro Kamado regresa a su hogar para hallar a su familia asesinada por demonios y a su hermana Nezuko transformada en una criatura demoníaca. Con compasión indomable, se entrena como cazador de demonios para devolverle la humanidad a su hermana.",
+    "genres": ["Acción", "Fantasía", "Shonen"],
+    "studio": "Ufotable",
+    "year": 2019,
+    "season": "2019 - Presente",
+    "episodes": 55,
+    "status": "En Emisión",
+    "overallScore": 8.9,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 8.0,
+      "storyComment": "Estructura shonen tradicional y predecible, pero cargada de corazón sincero y empatía hacia los rivales.",
+      "animation": 10.0,
+      "animationComment": "Ufotable exhibe el sakuga digital más pulido y vistoso que se haya visto en la pantalla chica.",
+      "characters": 8.6,
+      "charactersComment": "El elenco de Pilares (Hashira) y las Lunas Superiores desbordan carisma visual y estilos de respiración únicos.",
+      "soundtrack": 9.5,
+      "soundtrackComment": "Yuki Kajiura y Go Shiina fusionan sinfonía orquestal con instrumentos folclóricos japoneses sublimes."
+    },
+    "pros": [
+      "Nivel técnico de animación cinematográfico en cada temporada",
+      "Combates de una belleza coreográfica hipnotizante",
+      "Nobleza y empatía incondicional de Tanjiro",
+      "Banda sonora grandilocuente"
+    ],
+    "cons": [
+      "Trama que se adhiere rígidamente a tropos clásicos"
+    ],
+    "verdict": "Un prodigio audiovisual que llevó la animación televisiva a cotas reservadas antes al cine de gran presupuesto.",
+    "fullReview": "Kimetsu no Yaiba es una demostración incontestable del poder de la artesanía de animación. Ufotable dotó al manga de una vitalidad cromática inigualable, haciendo que cada corte de katana sea un espectáculo visual memorable.",
+    "spoilerSection": "La batalla contra Gyutaro y Daki en el Barrio del Placer sigue siendo uno de los mayores hitos técnicos de la televisión japonesa.",
+    "communityReviews": [
+      {
+        "id": "cr-kny-1",
+        "author": "FlameHashira",
+        "rating": 9,
+        "date": "2024-02-14",
+        "title": "Ufotable no es de este planeta",
+        "content": "La calidad de los efectos de respiración de agua y fuego es insuperable. Puro disfrute visual.",
+        "likes": 178,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "kaguya-sama",
+    "title": "Kaguya-sama: Love is War",
+    "japaneseTitle": "かぐや様は告らせたい",
+    "coverImage": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "Kaguya Shinomiya y Miyuki Shirogane presiden el consejo estudiantil de la élite escolar. Aunque se aman con locura, su orgullo titánico les impide confesarse: en su visión, quien da el primer paso queda sometido al otro en una implacable guerra psicológica romántica.",
+    "genres": ["Comedia", "Romance", "Psicológico"],
+    "studio": "A-1 Pictures",
+    "year": 2019,
+    "season": "2019 - 2022",
+    "episodes": 37,
+    "status": "Finalizado",
+    "overallScore": 9.2,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 9.1,
+      "storyComment": "Comedia romántica brillante donde los personajes no se estancan y evolucionan emocionalmente.",
+      "animation": 9.4,
+      "animationComment": "Dirección expresiva genial de Mamoru Hatakeyama con parodias visuales y gags ingeniosos.",
+      "characters": 9.6,
+      "charactersComment": "Kaguya, Shirogane, Chika Fujiwara e Ishigami forman el elenco cómico más equilibrado del anime.",
+      "soundtrack": 8.9,
+      "soundtrackComment": "Openings estilo big-band y funk interpretados por el legendario Masayuki Suzuki."
+    },
+    "pros": [
+      "Comedia ingeniosa que no pierde fuelle a lo largo de 3 temporadas",
+      "Progreso romántico real y satisfactorio",
+      "Desarrollo estelar de personajes secundarios como Ishigami",
+      "Dirección visual rebosante de creatividad"
+    ],
+    "cons": [
+      "Estructura episódica que al principio parece reiterativa"
+    ],
+    "verdict": "La comedia romántica definitiva de la modernidad. Entrega carcajadas constantes combinadas con emoción genuina.",
+    "fullReview": "Kaguya-sama eleva las pequeñas inseguridades del enamoramiento adolescente a una contienda bélica donde el orgullo está en juego. La serie sabe cuándo hacer reír y cuándo conmover de verdad con sus resoluciones.",
+    "spoilerSection": "La noche del festival cultural con la lluvia de globos de corazón corona uno de los momentos cumbres del romance del anime.",
+    "communityReviews": [
+      {
+        "id": "cr-ks-1",
+        "author": "IshigamiFan",
+        "rating": 10,
+        "date": "2023-04-18",
+        "title": "La mejor rom-com de la historia",
+        "content": "Tiene momentos donde te ahogas de la risa y otros donde se te encoge el corazón de ternura.",
+        "likes": 215,
+        "hasSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "chainsaw-man",
+    "title": "Chainsaw Man",
+    "japaneseTitle": "チェンソーマン",
+    "coverImage": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80",
+    "synopsis": "Denji es un joven desposeído que paga las deudas de su padre cazando demonios con su perro motosierra Pochita. Traicionado y despedazado, renace fusionado como el Demonio Motosierra y es reclutado por Makima en los cazadores de demonios de Seguridad Pública.",
+    "genres": ["Acción", "Sobrenatural", "Shonen"],
+    "studio": "MAPPA",
+    "year": 2022,
+    "season": "Otoño 2022",
+    "episodes": 12,
+    "status": "En Emisión",
+    "overallScore": 8.8,
+    "isFeatured": false,
+    "breakdown": {
+      "story": 8.5,
+      "storyComment": "Tono irreverente y descarnado que rompe los moldes de justicia y rectitud del héroe estándar.",
+      "animation": 9.6,
+      "animationComment": "Enfoque cinematográfico occidental dirigido por Ryu Nakayama con animación de personajes realista y gore estético.",
+      "characters": 9.0,
+      "charactersComment": "Denji, Power, Aki y Makima forman una familia disfuncional tan fascinante como trágica.",
+      "soundtrack": 9.5,
+      "soundtrackComment": "Banda sonora industrial de Kensuke Ushio y 12 canciones de ending distintas con animación única."
+    },
+    "pros": [
+      "Dirección cinematográfica audaz e innovadora",
+      "12 temas de ending exclusivos con animaciones independientes",
+      "Protagonistas con anhelos cotidianos y crudos",
+      "Música contundente de Kensuke Ushio"
+    ],
+    "cons": [
+      "División entre puristas del manga por su tono más cinematográfico"
+    ],
+    "verdict": "Una adaptación visceral con ambición autoral única que oxigena el panorama de la acción sobrenatural.",
+    "fullReview": "Chainsaw Man se atreve a ser diferente. Denji no busca salvar el mundo ni convertirse en el más fuerte; busca desayuno caliente, un techo y cariño. Ese anhelo mundano choca con un mundo atroz plagado de demonios engendrados por los miedos humanos.",
+    "spoilerSection": "La emboscada de Katana Man y el sacrificio de Himeno marcan el fin del confort y sumergen la trama en el desconsuelo.",
+    "communityReviews": [
+      {
+        "id": "cr-csm-1",
+        "author": "PowerPresident",
+        "rating": 9,
+        "date": "2023-01-20",
+        "title": "Cine puro en formato anime",
+        "content": "La atención a los detalles cotidianos en la casa de Aki y la crudeza de los combates son una maravilla.",
+        "likes": 160,
+        "hasSpoiler": false
+      }
+    ]
+  }
+]
